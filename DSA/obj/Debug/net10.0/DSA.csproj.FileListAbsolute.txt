@@ -1,0 +1,14 @@
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/bin/Debug/net10.0/DSA
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/bin/Debug/net10.0/DSA.deps.json
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/bin/Debug/net10.0/DSA.runtimeconfig.json
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/bin/Debug/net10.0/DSA.dll
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/bin/Debug/net10.0/DSA.pdb
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/DSA.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/DSA.AssemblyInfoInputs.cache
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/DSA.AssemblyInfo.cs
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/DSA.csproj.CoreCompileInputs.cache
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/DSA.dll
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/refint/DSA.dll
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/DSA.pdb
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/DSA.genruntimeconfig.cache
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/ref/DSA.dll
