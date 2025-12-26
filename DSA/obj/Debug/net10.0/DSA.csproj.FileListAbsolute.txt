@@ -12,3 +12,4 @@
 /Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/DSA.pdb
 /Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/DSA.genruntimeconfig.cache
 /Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/ref/DSA.dll
+/Users/rao/Documents/Github/software-engineering/dsa-csharp/DSA/obj/Debug/net10.0/DSA.sourcelink.json
